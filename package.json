@@ -1,0 +1,27 @@
+{
+  "name": "vocabulary-extractor-plugin",
+  "version": "1.0.0",
+  "description": "AI Agent 词汇提取与练习表格生成插件",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/text-input-test.js",
+    "example": "node examples/text-input-example.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "vocabulary",
+    "ocr",
+    "translation",
+    "pdf"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "node-cache": "^5.1.2",
+    "tesseract.js": "^5.0.3",
+    "pdfkit": "^0.13.0",
+    "fs-extra": "^11.1.1"
+  }
+}
